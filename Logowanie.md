@@ -90,7 +90,7 @@ Do logowania służy endpoint `/api/v1/auth/signin`
 - `schools` - Szkoły w danym symbolu do których został przydzielony dostęp dla użytkownika
   - `name` - Nazwa szkoły
   - `id` - Id szkoły
-  - `headers` - Headers'y wymagane w panelu ucznia danej szkoły
+  - `headers` - Headers'y potrzebne do wysłania requesta w module `uonetplus-uczen`
   - `students` - Uczniowie danej szkoły do których został przydzielony dostęp dla użytkownika
     - `id` - ID ucznia
     - `student_id` - ID ucznia w danej szkole
