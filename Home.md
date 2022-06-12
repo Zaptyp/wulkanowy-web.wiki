@@ -1,1 +1,1 @@
-Welcome to the wulkanowy-web wiki!
+Welcome to the wulkanowy-web wiki! (Nieaktualne)
