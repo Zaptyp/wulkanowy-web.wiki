@@ -113,7 +113,7 @@ Do logowania służy endpoint `/api/v1/auth/signin`
       - `end` - Data zakończenia semestru
       - `class_id` - ID klasy
       - `unit_id` - ID jednostki sprawozdawczej
-      - `current` - Czy semestr jest akutalny
+      - `current` - Czy semestr jest aktualny
       - `id` - ID semestru
 
 ## Błędy
