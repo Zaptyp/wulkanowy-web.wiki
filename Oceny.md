@@ -15,7 +15,7 @@ Do pobierania informacji o ocenach ucznia służy endpoint `/api/v1/uonetplus-uc
     "X-V-AppGuid": "2w68d2SFGnvRtVhuXoLYdxL3ue4F9yqD",
     "X-V-RequestVerificationToken": "7SaCmj247xiKA4nQcTqLJ8J56UnZpxL3zLNENZjKAdFQN3xN26EwRdhAezyo5Wx3P2iWVPLTc3fpjPCNMbEPLmxF4RrLeaAGdQevu8pgbEB2TocqfBPjWzNLyHXBcqxKM"
   },
-  "student": {
+  "register_cookies": {
     "idBiezacyDziennik": "15",
     "idBiezacyUczen": "1",
     "idBiezacyDziennikPrzedszkole": "0",
