@@ -34,47 +34,48 @@ Do logowania służy endpoint `/api/v1/auth/signin`
         },
         "students": [
           {
-            "id": 1,
             "student_id": 1,
             "student_name": "Jan",
             "student_second_name": "Marek",
             "student_surname": "Kowalski",
-            "is_register": true,
-            "register_id": 15,
-            "kindergarten_register_id": 0,
-            "level": 4,
-            "symbol": "A",
-            "name": null,
-            "year": 2018,
-            "start": "2018-09-01T00:00:00",
-            "end": "2019-08-31T00:00:00",
-            "full_name": "4A 2018 - Jan Kowalski",
-            "cookies": {
-              "idBiezacyDziennik": "15",
-              "idBiezacyUczen": "1",
-              "idBiezacyDziennikPrzedszkole": "0",
-              "biezacyRokSzkolny": "2018"
-            },
-            "semesters": [
+            "registers": [
               {
-                "number": 1,
+                "is_register": true,
+                "register_id": 15,
+                "kindergarten_register_id": 0,
                 "level": 4,
+                "symbol": "A",
+                "year": 2018,
                 "start": "2018-09-01T00:00:00",
-                "end": "2019-01-31T00:00:00",
-                "class_id": 1,
-                "unit_id": 6,
-                "current": false,
-                "id": 15
-              },
-              {
-                "number": 2,
-                "level": 4,
-                "start": "2019-02-01T00:00:00",
                 "end": "2019-08-31T00:00:00",
-                "class_id": 1,
-                "unit_id": 6,
-                "current": true,
-                "id": 16
+                "cookies": {
+                  "idBiezacyDziennik": "15",
+                  "idBiezacyUczen": "1",
+                  "idBiezacyDziennikPrzedszkole": "0",
+                  "biezacyRokSzkolny": "2018"
+                },
+                "semesters": [
+                  {
+                    "number": 1,
+                    "level": 4,
+                    "start": "2018-09-01T00:00:00",
+                    "end": "2019-01-31T00:00:00",
+                    "class_id": 1,
+                    "unit_id": 6,
+                    "current": false,
+                    "id": 15
+                  },
+                  {
+                    "number": 2,
+                    "level": 4,
+                    "start": "2019-02-01T00:00:00",
+                    "end": "2019-08-31T00:00:00",
+                    "class_id": 1,
+                    "unit_id": 6,
+                    "current": true,
+                    "id": 16
+                  }
+                ]
               }
             ]
           }
@@ -92,29 +93,28 @@ Do logowania służy endpoint `/api/v1/auth/signin`
   - `id` - Id szkoły
   - `headers` - Headers'y potrzebne do wysłania requesta w module `uonetplus-uczen`
   - `students` - Uczniowie danej szkoły do których został przydzielony dostęp dla użytkownika
-    - `id` - ID ucznia
     - `student_id` - ID ucznia w danej szkole
     - `student_name` - Imię ucznia
     - `student_second_name` - Drugie imię ucznia
     - `student_surname` - Nazwisko ucznia
-    - `register_id` - ID dziennika
-    - `kindergarten_register_id` - ID dziennika przedszkolnego
-    - `level` - Poziom klasy do której uczęszcza uczeń
-    - `symbol` - Symbol klasy do której ucząszcza uczeń
-    - `year` - Rok szkolny
-    - `start` - Data rozpoczącia roku szkonego
-    - `end` - Data zakończenia roku szkolnego
-    - `full_name` - Pełna nazwa ucznia według wzoru: `levelsymbol - name surname`
-    - `cookies` - Dane ucznia potrzebne do wysłania requesta w module `uonetplus-uczen`
-    - `semesters` - Semestry w danym roku szkolnym
-      - `number` - Numer semestru
-      - `level` - Poziom klasy w danym semestrze
-      - `start` - Data rozpoczęcia semestru
-      - `end` - Data zakończenia semestru
-      - `class_id` - ID klasy
-      - `unit_id` - ID jednostki sprawozdawczej
-      - `current` - Czy semestr jest aktualny
-      - `id` - ID semestru
+    - `registers` - lista dzienników
+      - `register_id` - ID dziennika
+      - `kindergarten_register_id` - ID dziennika przedszkolnego
+      - `level` - Poziom klasy do której uczęszcza uczeń
+      - `symbol` - Symbol klasy do której ucząszcza uczeń
+      - `year` - Rok szkolny
+      - `start` - Data rozpoczącia roku szkonego
+      - `end` - Data zakończenia roku szkolnego
+      - `cookies` - Dane ucznia potrzebne do wysłania requesta w module `uonetplus-uczen`
+      - `semesters` - Semestry w danym roku szkolnym
+        - `number` - Numer semestru
+        - `level` - Poziom klasy w danym semestrze
+        - `start` - Data rozpoczęcia semestru
+        - `end` - Data zakończenia semestru
+        - `class_id` - ID klasy
+        - `unit_id` - ID jednostki sprawozdawczej
+        - `current` - Czy semestr jest aktualny
+        - `id` - ID semestru
 
 ## Błędy
 - `incorrect_username_or_password` - Adres e-mail/Nazwa użytkownika lub hasło jest nie poprawne
