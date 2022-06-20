@@ -1,5 +1,5 @@
 # Witaj w dokumentacji UonetplusAPI!
-### Dokumentacja jest jeszcze nie pełna i ciągle uzupełniana. Przepraszamy za niedostępność niektórych informacji.
+> Dokumentacja jest aktualna z najnowszą wersją [UonetplusAPI](https://github.com/marioneq4958/uonetplus_api). Czasami w wulkanowym web występuje starsza wersja api niż aktualna i dokumentacja może nie być zgodna z wersją która jest używana w wulkanowym web.
 
 ## Spis endpointów:
 - `/api/v1`
