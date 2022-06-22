@@ -9,7 +9,7 @@
     - [`/school-info`](https://github.com/Zaptyp/wulkanowy-web/wiki/Informacje-o-szkole)
     - [`/grades`](https://github.com/Zaptyp/wulkanowy-web/wiki/Oceny)
     - [`/notes`](https://github.com/Zaptyp/wulkanowy-web/wiki/Uwagi-i-osiągnięcia)
-    - [`/conferences`](https://github.com/Zaptyp/wulkanowy-web/wiki/Zabrania)
+    - [`/conferences`](https://github.com/Zaptyp/wulkanowy-web/wiki/Zebrania)
     - `/mobile-access`
       - `/get-registered-devices`
       - `/register-device`
