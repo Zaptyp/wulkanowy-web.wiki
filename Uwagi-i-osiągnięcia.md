@@ -31,7 +31,7 @@ Do pobierania uwag i osiągnięć ucznia służy endpoint `/api/v1/uonetplus-ucz
 - `school_id` - ID szkoły
 - `ssl` - Czy używać https
 - `headers`- Headersy potrzebne do wysłania request'a w module `uonetplus-uczen`
-- `student` - Dane ucznia potrzebne do wysłania requesta w module `uonetplus-uczen`
+- `register_cookies` - Dane dziennika potrzebne do wysłania requesta w module `uonetplus-uczen`
 - `session_data` - Dane sesji danego symolu
 
 Wszystkie te dane można zdobyć w [Logowaniu](https://github.com/Zaptyp/wulkanowy-web/wiki/Logowanie)
