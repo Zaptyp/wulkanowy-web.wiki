@@ -31,7 +31,7 @@ Do pobierania informacji o ocenach ucznia służy endpoint `/api/v1/uonetplus-uc
 - `school_id` - ID szkoły
 - `ssl` - Czy używać https
 - `headers`- Headersy potrzebne do wysłania request'a w module `uonetplus-uczen`
-- `student` - Dane ucznia potrzebne do wysłania requesta w module `uonetplus-uczen`
+- `register_cookies` - Dane dziennika potrzebne do wysłania requesta w module `uonetplus-uczen`
 - `session_data` - Dane sesji danego symolu
 - `payload`
   - `okres` - ID semestru
