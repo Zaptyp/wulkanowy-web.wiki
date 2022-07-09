@@ -16,5 +16,6 @@
     - `/textbooks`
        - `/get-textbooks-school-years`
        - `/get-student-textbooks`
+    - `/student-data`
   - `github`
 
