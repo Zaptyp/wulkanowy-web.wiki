@@ -15,7 +15,7 @@ Do obieranie danych do zarejestrowania nowego urządzenia mobilnego służy endp
     "X-V-AppGuid": "2w68d2SFGnvRtVhuXoLYdxL3ue4F9yqD",
     "X-V-RequestVerificationToken": "7SaCmj247xiKA4nQcTqLJ8J56UnZpxL3zLNENZjKAdFQN3xN26EwRdhAezyo5Wx3P2iWVPLTc3fpjPCNMbEPLmxF4RrLeaAGdQevu8pgbEB2TocqfBPjWzNLyHXBcqxKM"
   },
-  "student": {
+  "register_cookies": {
     "idBiezacyDziennik": "15",
     "idBiezacyUczen": "1",
     "idBiezacyDziennikPrzedszkole": "0",
@@ -31,7 +31,7 @@ Do obieranie danych do zarejestrowania nowego urządzenia mobilnego służy endp
 - `school_id` - ID szkoły
 - `ssl` - Czy używać https
 - `headers`- Headersy potrzebne do wysłania request'a w module `uonetplus-uczen`
-- `student` - Dane ucznia potrzebne do wysłania requesta w module `uonetplus-uczen`
+- `register_cookies` - Dane dziennika potrzebne do wysłania requesta w module `uonetplus-uczen`
 - `session_data` - Dane sesji danego symolu
 
 Wszystkie te dane można zdobyć w [Logowaniu](https://github.com/Zaptyp/wulkanowy-web/wiki/Logowanie)
