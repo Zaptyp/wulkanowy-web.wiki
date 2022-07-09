@@ -16,6 +16,6 @@
     - `/textbooks`
        - `/get-textbooks-school-years`
        - `/get-student-textbooks`
-    - `/student-data`
+    - [`/student-data`](https://github.com/Zaptyp/wulkanowy-web/wiki/Dane-ucznia)
   - `github`
 
