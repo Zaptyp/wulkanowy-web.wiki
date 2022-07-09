@@ -13,5 +13,8 @@
       - `/get-registered-devices`
       - `/register-device`
       - `/delete-registered-device`
+    - `/textbooks`
+       - `/get-textbooks-school-years`
+       - `/get-student-textbooks`
   - `github`
 
